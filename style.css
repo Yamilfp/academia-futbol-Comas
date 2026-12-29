@@ -225,3 +225,22 @@
       html { scroll-behavior:auto; }
       *, *::before, *::after { transition:none!important; animation:none!important; }
     }
+@media (max-width: 768px) {
+  .benefit-icon {
+    display: flex; 
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    gap: 16px;
+    padding-bottom: 12px;
+    -webkit-overflow-scrolling: touch;   
+  } 
+  .benefit-icon::-webkit-scrollbar {
+    display: none;
+  }
+
+  .benefit { 
+    flex: 0 0 80%;
+    scroll-snap-align: start;
+  }
+}
