@@ -226,7 +226,7 @@
       *, *::before, *::after { transition:none!important; animation:none!important; }
     }
 @media (max-width: 768px) {
-  .benefit-icon {
+  .benefit-grid {
     display: flex; 
     flex-wrap: nowrap;
     overflow-x: auto;
@@ -235,7 +235,7 @@
     padding-bottom: 12px;
     -webkit-overflow-scrolling: touch;   
   } 
-  .benefit-icon::-webkit-scrollbar {
+  .benefit-grid::-webkit-scrollbar {
     display: none;
   }
 
